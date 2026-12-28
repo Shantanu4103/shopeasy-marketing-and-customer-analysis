@@ -51,20 +51,19 @@ The data covers customers, geography, products, customer journey, engagement and
 
 | Area | Finding | Why it matters |
 |---|---|---|
-| Conversion | [Best and worst months, with rates] | [Impact] |
-| Engagement | [Trend and top content type] | [Impact] |
-| Reviews | [Sentiment counts and average rating] | [Impact] |
+| Conversion | Conversion rates dipped to 5% in October (with May noted as the lowest month during the review) before rebounding to 10.2% in December; kayaks, ski boots, and baseball gloves led performance. | Shows Q4 demand can recover with targeted seasonality, so marketing budget should focus on high-converting products and timing rather than flat spend. |
+| Engagement | Overall social media views declined over the year (peaking in February and July, then falling from August—especially blogs from September to December), while clicks and likes stayed relatively steadier at 15–37% relative to views. | Lower top-of-funnel reach limits future conversions, meaning blog/content formats need refreshing and stronger CTAs. |
+| Reviews | Average rating stayed around 3.7 (below the 4.0 target), with most feedback in 4–5 stars alongside mixed positive/negative sentiment pockets (and exact sentiment counts not stated in the video). | Star averages hide friction; following up on mixed/negative reviews and products under 3.5 helps lift ratings and retention. |
 
 ## ✅ What I Recommend
 
-1. **Conversion:** [Action based on your finding]
-2. **Engagement:** [Action based on your finding]
-3. **Customer feedback:** [Action based on your finding]
+1. **Conversion:** ocus marketing spend and seasonal promotions on high-converting products (such as kayaks, ski boots, and baseball gloves) while digging into what caused the October dip and May low.
+2. **Engagement:** Refresh lagging formats—especially blog content in Q4—and test stronger calls to action or interactive/user-generated formats to reverse declining views.
+3. **Customer feedback:** Refresh lagging formats—especially blog content in Q4—and test stronger calls to action or interactive/user-generated formats to reverse declining views.
 
 ## 📁 Project Files
 
 - [Power BI dashboard](Dashboard.pbix)
-- [Presentation](Presentation.pptx)
 - [SQL scripts](sql/)
 - [Python script](python/customer_reviews_enrichment.py)
 
@@ -82,4 +81,4 @@ Based on Ali Ahmad's [Marketing Analysis portfolio series](https://www.youtube.c
 
 ## 👤 Author
 
-[Your name] · [LinkedIn] · [GitHub]
+Shantanu Shrotri · https://www.linkedin.com/in/shantanu-shrotri/ · https://github.com/Shantanu4103
