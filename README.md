@@ -31,21 +31,25 @@ ShopEasy is a fictional online store that is spending more on marketing while se
 
 The data covers customers, geography, products, customer journey, engagement and reviews.
 
-![Data model](images/model_view.png)
+<img width="1150" height="716" alt="Data model" src="https://github.com/user-attachments/assets/f0653ae8-3bd0-4bce-ab8d-86a61e24b97a" />
+
 
 ## 📊 Dashboard Tour
 
 ### Overview
-![Overview](images/overview.png)
+<img width="1380" height="747" alt="Overview" src="https://github.com/user-attachments/assets/2e1d2a70-63e5-4276-864b-dad8fd735532" />
+
 
 ### Conversion
-![Conversion](images/conversion.png)
+<img width="1331" height="742" alt="Conversion" src="https://github.com/user-attachments/assets/7c5ae03a-b3ad-438c-b575-ad835428e288" />
 
 ### Social Media Engagement
-![Social media](images/social_media.png)
+<img width="1317" height="742" alt="Social media" src="https://github.com/user-attachments/assets/d12f2fce-ff56-4d96-9dcf-e9efbff79764" />
+
 
 ### Customer Reviews
-![Reviews](images/reviews.png)
+<img width="1327" height="746" alt="Reviews" src="https://github.com/user-attachments/assets/58b38a31-fe4c-43c6-a211-cec6f862c83b" />
+
 
 ## 🔍 What I Found
 
